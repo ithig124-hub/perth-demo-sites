@@ -1,0 +1,51 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.6;padding-bottom:72px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0 0 .5em}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.brand{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:1.15rem;text-decoration:none;color:var(--brand-dark)}
+nav{display:flex;gap:20px;align-items:center;font-size:.95rem;font-weight:500}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--brand-dark)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--brand);color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:999px;border:0;font-size:1rem;cursor:pointer;transition:background .15s}
+.btn:hover{background:var(--brand-dark)}
+.btn.alt{background:#fff;color:var(--brand-dark);border:1.5px solid var(--brand)}
+.btn.alt:hover{background:var(--soft)}
+.hero{background:linear-gradient(160deg,var(--soft),#fff 70%);padding:72px 0 56px}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--brand-dark);background:#fff;border:1px solid var(--line);padding:6px 14px;border-radius:999px;margin-bottom:18px}
+.hero h1{font-size:clamp(2.1rem,5.2vw,3.5rem);max-width:16ch;color:var(--brand-dark)}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:56ch;margin:0 0 28px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hero .note{margin-top:14px;font-size:.92rem;color:var(--muted)}
+.phone-big{font-size:1.25rem;font-weight:700;color:var(--brand-dark);text-decoration:none}
+section{padding:64px 0}
+section.soft{background:var(--soft)}
+.grid{display:grid;gap:18px}
+.grid.services{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 1px 0 rgba(0,0,0,.02)}
+.card h3{font-size:1.2rem;margin-bottom:6px;color:var(--brand-dark)}
+.card p{margin:0;color:var(--muted);font-size:.98rem}
+ul.checks{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+ul.checks li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-weight:500;display:flex;gap:10px;align-items:center}
+ul.checks li::before{content:"✓";color:var(--brand);font-weight:700}
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start}
+@media(max-width:760px){.split{grid-template-columns:1fr}nav{display:none}}
+.booking{background:var(--brand-dark);color:#fff;border-radius:22px;padding:32px;text-align:center}
+.booking h2{color:#fff}
+.booking p{color:rgba(255,255,255,.85)}
+.booking .btn{background:#fff;color:var(--brand-dark)}
+.booking .btn:hover{background:var(--soft)}
+.booking .btn.alt{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.booking .btn.alt:hover{background:rgba(255,255,255,.1)}
+.areas{color:var(--muted);font-size:.95rem;margin-top:18px}
+footer{background:#141a18;color:rgba(255,255,255,.75);padding:36px 0 28px;font-size:.93rem}
+footer a{color:#fff;text-decoration:none}
+footer .cols{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;background:#fff;border-top:1px solid var(--line);padding:10px 14px;gap:10px;box-shadow:0 -4px 20px rgba(0,0,0,.08)}
+.sticky a{flex:1;text-align:center;text-decoration:none;font-weight:600;padding:13px 8px;border-radius:999px;font-size:.98rem}
+.sticky .call{background:var(--brand);color:#fff}
+.sticky .mail{background:var(--soft);color:var(--brand-dark);border:1px solid var(--line)}
+@media(max-width:760px){.sticky{display:flex}}
